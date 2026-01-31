@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/allPaths-BqpCHWB_.js","assets/index-DLOviMB1.js","assets/index-B-fsa5Ru.js","assets/index-Ds10MS78.js","assets/index-pnNCfdb-.css"])))=>i.map(i=>d[i]);
+import{c as o,d as n,_ as i}from"./index-Ds10MS78.js";var _=function(e,a){return o(void 0,void 0,void 0,function(){var t;return n(this,function(r){switch(r.label){case 0:return[4,i(()=>import("./allPaths-BqpCHWB_.js"),__vite__mapDeps([0,1,2,3,4]))];case 1:return t=r.sent().getIconPaths,[2,t(e,a)]}})})};export{_ as allPathsLoader};
